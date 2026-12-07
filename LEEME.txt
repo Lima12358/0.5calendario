@@ -1,0 +1,49 @@
+CALENDARIO DE ADVIENTO 2026 — PAQUETE REVISADO
+================================================
+
+ARCHIVOS
+- index.html: estructura de las dos escenas y las dos páginas del libro.
+- estilos.css: acabado perlado de la caja, iluminación, nieve, libro, solapas y pergaminos ornamentales.
+- script.js: apertura, árbol animado, 24 casillas, fechas y música.
+- regalos.js: contenido editable de los 24 días.
+- arbol-referencia.jpg: imagen de referencia visual compartida.
+
+SUBIR A UN REPOSITORIO NUEVO
+1. Creá un repositorio nuevo para conservar intacta la versión anterior.
+2. Subí los seis archivos a la raíz del repositorio, sin carpetas.
+3. Conservá exactamente los nombres: index.html, estilos.css, script.js, regalos.js, LEEME.txt y arbol-referencia.jpg.
+4. En Settings > Pages, elegí Deploy from a branch, main y /(root).
+
+EDITAR REGALOS
+Abrí regalos.js y buscá el número del día. Cada objeto admite:
+- type: "text" con title y text.
+- type: "image" con src y opcionalmente alt.
+- type: "video" con src.
+- type: "audio" con src.
+- type: "link" con url y text.
+
+Ejemplo de foto:
+8: {title:"Un recuerdo", type:"image", src:"foto.jpg", alt:"Una foto especial"}
+
+Subí los archivos multimedia a la raíz del repositorio y escribí el nombre exacto en src.
+
+MODO DE PRUEBA
+En script.js buscá:
+const TEST_MODE = true;
+Dejalo en true durante las pruebas. Antes de compartir el calendario, cambialo a false.
+Con false, solo se habilitan las fechas alcanzadas según el calendario local del dispositivo.
+
+DISEÑO Y FUNCIONAMIENTO
+- Las 24 solapas se distribuyen entre las dos páginas, 12 por página.
+- Las solapas tienen posiciones dispersas y tres interacciones progresivas.
+- El árbol se genera en SVG con dos guirnaldas de múltiples vueltas, luces individuales, destellos y una estrella que realiza tres destellos en cada ciclo.
+- Hay cuatro diseños ordinarios de pergamino y un diseño dorado exclusivo para los días 24 y 31.
+- Las solapas abiertas permanecen rotas durante la visita; al tocarlas otra vez se vuelve a mostrar el regalo.
+- Al recargar o volver a entrar, el libro vuelve a su estado inicial.
+
+MÚSICA
+El calendario utiliza un reproductor incrustado de YouTube para All I Want for Christmas Is You.
+La reproducción depende de la disponibilidad de YouTube y de las políticas de reproducción del navegador. El inicio se solicita después de abrir la caja.
+
+VERIFICACIÓN
+Se verificaron la sintaxis de JavaScript, el parseo del HTML, las referencias a IDs del DOM, las dos capas independientes de casillas y la presencia de los diseños de pergamino. La comprobación visual final debe hacerse en el navegador del dispositivo donde se publique.
